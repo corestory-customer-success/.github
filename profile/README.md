@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://corestory.ai"><img src="./docs/images/corestory-banner.png" alt="CoreStory" width="480" /></a>
+  <a href="https://corestory.ai"><img src="https://raw.githubusercontent.com/corestory-customer-success/.github/main/docs/images/corestory-banner.png" alt="CoreStory" width="480" /></a>
 </p>
 
 <h1 align="center">Customer Success</h1>
@@ -11,7 +11,7 @@
 
 ---
 
-## <img src="./docs/images/corestory-icon.png" alt="" width="28" align="absmiddle" /> About
+## <img src="https://raw.githubusercontent.com/corestory-customer-success/.github/main/docs/images/corestory-icon.png" alt="" width="28" align="absmiddle" /> About
 
 The CoreStory Customer Success organization helps customers understand legacy systems and modernize them with **CoreStory** (the reverse-engineered spec and intelligence model), **Claude Code** (agentic implementation) and **VS Code** (IDE and review surface).
 
