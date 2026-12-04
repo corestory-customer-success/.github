@@ -13,7 +13,9 @@ Here you will find the tools, playbooks, processes, demos and documentation we u
 
 ---
 
-## 📘 Playbooks<br/><small><small><small>Runnable, step-by-step guides for a specific target technology</small></small></small>
+## 📘 Playbooks
+
+<sub>Runnable, step-by-step guides for a specific target technology</sub>
 
 <table>
 <tr>
@@ -43,7 +45,9 @@ The finished machinery of a CoreStory forward-engineering playbook with the targ
 </tr>
 </table>
 
-## 🧭 Processes<br/><small><small><small>Specifications of how a modernization program runs</small></small></small>
+## 🧭 Processes
+
+<sub>Specifications of how a modernization program runs</sub>
 
 <table>
 <tr>
@@ -73,7 +77,9 @@ Start here to write a **new process**. Scaffold your own repository (with Claude
 </tr>
 </table>
 
-## 🧰 Tools<br/><small><small><small>Software and skills that drive CoreStory and track delivery</small></small></small>
+## 🧰 Tools
+
+<sub>Software and skills that drive CoreStory and track delivery</sub>
 
 <table>
 <tr>
@@ -106,7 +112,9 @@ Run a complete **CoreStory on your own machine** (Minikube, Docker or OpenShift 
 </tr>
 </table>
 
-## 🏦 Demos<br/><small><small><small>Demo codebases and modernization examples</small></small></small>
+## 🏦 Demos
+
+<sub>Demo codebases and modernization examples</sub>
 
 <table>
 <tr>
@@ -131,7 +139,9 @@ The same COBOL system modernized into **Spring Boot** micro-services with **IBM 
 </tr>
 </table>
 
-## 🎯 Delivery<br/><small><small><small>Delivery projects as well as proof of value (POV) projects: the customer and partner engagements, and the work built for them</small></small></small>
+## 🎯 Delivery
+
+<sub>Delivery projects as well as proof of value (POV) projects: the customer and partner engagements, and the work built for them</sub>
 
 <table>
 <tr>
@@ -164,7 +174,9 @@ Tracks the **CoreStory V3 testing** effort that supports proof-of-value work.
 </tr>
 </table>
 
-## 📚 Documentation<br/><small><small><small>Guides and references</small></small></small>
+## 📚 Documentation
+
+<sub>Guides and references</sub>
 
 <table>
 <tr>
@@ -183,7 +195,9 @@ The standards and best practices for how CoreStory documents are produced: the a
 </tr>
 </table>
 
-## 🧪 Examples<br/><small><small><small>Case studies built from real ingestion exercises</small></small></small>
+## 🧪 Examples
+
+<sub>Case studies built from real ingestion exercises</sub>
 
 <table>
 <tr>
