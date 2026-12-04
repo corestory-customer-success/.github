@@ -15,7 +15,7 @@ Here you will find the tools, playbooks, processes, demos and documentation we u
 
 ## 📘 Playbooks
 
-<sub>Runnable, step-by-step guides for a specific target technology</sub>
+Runnable, step-by-step guides for a specific target technology
 
 <table>
 <tr>
@@ -47,7 +47,7 @@ The finished machinery of a CoreStory forward-engineering playbook with the targ
 
 ## 🧭 Processes
 
-<sub>Specifications of how a modernization program runs</sub>
+Specifications of how a modernization program runs
 
 <table>
 <tr>
@@ -79,7 +79,7 @@ Start here to write a **new process**. Scaffold your own repository (with Claude
 
 ## 🧰 Tools
 
-<sub>Software and skills that drive CoreStory and track delivery</sub>
+Software and skills that drive CoreStory and track delivery
 
 <table>
 <tr>
@@ -114,7 +114,7 @@ Run a complete **CoreStory on your own machine** (Minikube, Docker or OpenShift 
 
 ## 🏦 Demos
 
-<sub>Demo codebases and modernization examples</sub>
+Demo codebases and modernization examples
 
 <table>
 <tr>
@@ -141,7 +141,7 @@ The same COBOL system modernized into **Spring Boot** micro-services with **IBM 
 
 ## 🎯 Delivery
 
-<sub>Delivery projects as well as proof of value (POV) projects: the customer and partner engagements, and the work built for them</sub>
+Delivery projects as well as proof of value (POV) projects: the customer and partner engagements, and the work built for them
 
 <table>
 <tr>
@@ -176,7 +176,7 @@ Tracks the **CoreStory V3 testing** effort that supports proof-of-value work.
 
 ## 📚 Documentation
 
-<sub>Guides and references</sub>
+Guides and references
 
 <table>
 <tr>
@@ -197,7 +197,7 @@ The standards and best practices for how CoreStory documents are produced: the a
 
 ## 🧪 Examples
 
-<sub>Case studies built from real ingestion exercises</sub>
+Case studies built from real ingestion exercises
 
 <table>
 <tr>
