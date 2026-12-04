@@ -177,6 +177,9 @@ The central home for CoreStory documents in PDF and Markdown: CLU vs Direct API/
 </td>
 <td width="50%" valign="top">
 
+### [CoreStory Standards](https://github.com/corestory-customer-success/corestory-standards)
+The standards and best practices for how CoreStory documents are produced: the approved **PDF style** (black cover, gold accents, brand colours) and the **Claude Code skill** that builds it.
+
 </td>
 </tr>
 </table>
