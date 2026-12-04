@@ -13,7 +13,7 @@ Here you will find the tools, playbooks, processes, demos and documentation we u
 
 ---
 
-## 📘 Playbooks<br/><sub><sub>Runnable, step-by-step guides for a specific target technology</sub></sub>
+## 📘 Playbooks<br/><sub>Runnable, step-by-step guides for a specific target technology</sub>
 
 <table>
 <tr>
@@ -43,7 +43,7 @@ The finished machinery of a CoreStory forward-engineering playbook with the targ
 </tr>
 </table>
 
-## 🧭 Processes<br/><sub><sub>Specifications of how a modernization program runs</sub></sub>
+## 🧭 Processes<br/><sub>Specifications of how a modernization program runs</sub>
 
 <table>
 <tr>
@@ -73,7 +73,7 @@ Start here to write a **new process**. Scaffold your own repository (with Claude
 </tr>
 </table>
 
-## 🧰 Tools<br/><sub><sub>Software and skills that drive CoreStory and track delivery</sub></sub>
+## 🧰 Tools<br/><sub>Software and skills that drive CoreStory and track delivery</sub>
 
 <table>
 <tr>
@@ -106,7 +106,7 @@ Run a complete **CoreStory on your own machine** (Minikube, Docker or OpenShift 
 </tr>
 </table>
 
-## 🏦 Demos<br/><sub><sub>Demo codebases and modernization examples</sub></sub>
+## 🏦 Demos<br/><sub>Demo codebases and modernization examples</sub>
 
 <table>
 <tr>
@@ -131,7 +131,7 @@ The same COBOL system modernized into **Spring Boot** micro-services with **IBM 
 </tr>
 </table>
 
-## 🎯 Delivery<br/><sub><sub>Delivery projects as well as proof of value (POV) projects: the customer and partner engagements, and the work built for them</sub></sub>
+## 🎯 Delivery<br/><sub>Delivery projects as well as proof of value (POV) projects: the customer and partner engagements, and the work built for them</sub>
 
 <table>
 <tr>
@@ -164,7 +164,7 @@ Tracks the **CoreStory V3 testing** effort that supports proof-of-value work.
 </tr>
 </table>
 
-## 📚 Documentation<br/><sub><sub>Guides and references</sub></sub>
+## 📚 Documentation<br/><sub>Guides and references</sub>
 
 <table>
 <tr>
@@ -183,7 +183,7 @@ The standards and best practices for how CoreStory documents are produced: the a
 </tr>
 </table>
 
-## 🧪 Examples<br/><sub><sub>Case studies built from real ingestion exercises</sub></sub>
+## 🧪 Examples<br/><sub>Case studies built from real ingestion exercises</sub>
 
 <table>
 <tr>
