@@ -4,7 +4,6 @@
 
 <h1 align="center">Customer Success</h1>
 
----
 
 ## <img src="https://raw.githubusercontent.com/corestory-customer-success/.github/main/docs/images/corestory-icon.png" alt="" width="28" align="absmiddle" /> About
 
