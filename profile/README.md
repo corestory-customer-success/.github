@@ -13,9 +13,7 @@ Here you will find the tools, playbooks, processes, demos and documentation we u
 
 ---
 
-## 📘 Playbooks
-
-Runnable, step-by-step guides for a specific target technology
+## 📘 Playbooks<br/><sub><sub>Runnable, step-by-step guides for a specific target technology</sub></sub>
 
 <table>
 <tr>
@@ -45,9 +43,7 @@ The finished machinery of a CoreStory forward-engineering playbook with the targ
 </tr>
 </table>
 
-## 🧭 Processes
-
-Specifications of how a modernization program runs
+## 🧭 Processes<br/><sub><sub>Specifications of how a modernization program runs</sub></sub>
 
 <table>
 <tr>
@@ -77,9 +73,7 @@ Start here to write a **new process**. Scaffold your own repository (with Claude
 </tr>
 </table>
 
-## 🧰 Tools
-
-Software and skills that drive CoreStory and track delivery
+## 🧰 Tools<br/><sub><sub>Software and skills that drive CoreStory and track delivery</sub></sub>
 
 <table>
 <tr>
@@ -112,9 +106,7 @@ Run a complete **CoreStory on your own machine** (Minikube, Docker or OpenShift 
 </tr>
 </table>
 
-## 🏦 Demos
-
-Demo codebases and modernization examples
+## 🏦 Demos<br/><sub><sub>Demo codebases and modernization examples</sub></sub>
 
 <table>
 <tr>
@@ -139,9 +131,7 @@ The same COBOL system modernized into **Spring Boot** micro-services with **IBM 
 </tr>
 </table>
 
-## 🎯 Delivery
-
-Delivery projects as well as proof of value (POV) projects: the customer and partner engagements, and the work built for them
+## 🎯 Delivery<br/><sub><sub>Delivery projects as well as proof of value (POV) projects: the customer and partner engagements, and the work built for them</sub></sub>
 
 <table>
 <tr>
@@ -174,9 +164,7 @@ Tracks the **CoreStory V3 testing** effort that supports proof-of-value work.
 </tr>
 </table>
 
-## 📚 Documentation
-
-Guides and references
+## 📚 Documentation<br/><sub><sub>Guides and references</sub></sub>
 
 <table>
 <tr>
@@ -195,9 +183,7 @@ The standards and best practices for how CoreStory documents are produced: the a
 </tr>
 </table>
 
-## 🧪 Examples
-
-Case studies built from real ingestion exercises
+## 🧪 Examples<br/><sub><sub>Case studies built from real ingestion exercises</sub></sub>
 
 <table>
 <tr>
